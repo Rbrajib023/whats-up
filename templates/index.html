@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>What's Up?</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h2>what's up<span>?</span></h2>
+            <p>A little space to talk.</p>
+        </header>
+
+
+        <!-- Welcome Screen -->
+        <section class="welcome-screen" id="welcomeScreen">
+
+            <div class="welcome-icon">♡</div>
+
+            <h1>Hey, U.<br>
+                What's on your mind?
+            </h1>
+
+            <p>
+                Take your time. There's no judgment here.
+                I'm listening.
+            </p>
+
+        </section>
+
+
+        <!-- Chat Area -->
+        <section class="chat-area" id="chatArea">
+
+            <div class="messages" id="messages"></div>
+
+        </section>
+
+
+        <!-- Input Area -->
+        <footer>
+
+            <div class="input-wrapper">
+
+                <textarea
+                    id="userInput"
+                    placeholder="Tell me what's going on..."
+                    rows="1">
+                </textarea>
+
+                <button id="sendButton" aria-label="Send message">
+                    ↑
+                </button>
+
+            </div>
+
+            <p class="disclaimer">
+                An AI companion for emotional support.
+                Not a substitute for professional care.
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+
